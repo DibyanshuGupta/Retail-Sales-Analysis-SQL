@@ -27,8 +27,10 @@ Project Folder Structure
 - screenshots: Contains the dashboard screenshot.
 - document: Contains project documentation.
 
+
  Dashboard Preview
-See the dashboard screenshot in the `screenshots` folder.
+
+![Retail Sales Dashboard](screenshots/Screenshot%20(123).png)
 
  Project Objective
 The objective is to use data analysis and visualization to understand retail sales performance and identify useful business insights.
